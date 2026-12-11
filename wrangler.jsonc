@@ -19,7 +19,7 @@
   },
   "compatibility_date": "2026-08-04",
   "compatibility_flags": ["nodejs_compat"],
-  "workers_dev": false,
+  "workers_dev": true,
   "preview_urls": false,
   "keep_vars": true,
   "assets": {
@@ -120,10 +120,14 @@
   // ▶ 方案 A：KV（默认启用，免费额度大、最通用）
   //  "kv_namespaces": [{ "binding": "KV" }],
   //
-  // ▶ 方案 B：D1（关系型，可与 Go 后端共享库）
-  // "d1_databases": [
-  //   { "binding": "DB", "database_name": "openlist", "database_id": "" }
-  // ],
+  // ▶ 方案 B：D1（关系型，可与 Go 后端共享库）—— 当前启用
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "openlist-tsworkers-db",
+      "database_id": "ea8d2495-5d68-4715-8139-b452c91b7d45",
+    },
+  ],
   //
   // ▶ 方案 C：Durable Objects（内置 SQLite，强一致）
   //   注意：DO 需要 migrations，且删除成本高，适合单租户部署。
