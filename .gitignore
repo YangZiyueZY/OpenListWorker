@@ -24,6 +24,7 @@ public_data
 .env.*.local
 # real secrets (keep the *.example templates tracked)
 .dev.vars
+.dev-data/
 .dev.vars.*
 !.dev.vars.example
 .wrangler
