@@ -1,0 +1,16 @@
+{
+  "storages.common.remark-tips": "仅用于自己辨识该存储，不会影响挂载路径",
+  "storages.common.enable_sign-tips": "为该存储的下载链接启用签名与有效期校验",
+  "storages.common.disable_index-tips": "不允许客户端列出该存储的目录内容",
+  "storages.common.web_proxy-tips": "通过本服务代理下载，而不是重定向到直链",
+  "storages.common.web_proxys.302_redirect": "302 重定向",
+  "storages.common.web_proxys.use_proxy_url": "使用代理地址",
+  "storages.common.web_proxys.native_proxy": "本机代理",
+  "storages.common.webdav_policy-tips": "WebDAV 请求走代理还是重定向",
+  "storages.common.seed_policy": "种子策略",
+  "storages.common.seed_policy-tips": "覆盖该存储自动生成传输种子（.oss）的全局策略",
+  "storages.common.seed_policys.inherit": "继承全局",
+  "storages.common.seed_policys.on": "开启",
+  "storages.common.seed_policys.off": "关闭",
+  "storages.common.down_proxy_url-tips": "自定义下载代理地址（支持 $path 占位符；留空则使用本服务代理）"
+}
